@@ -65,8 +65,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "FuseAppSDKFramework",
-            url: "https://dl.cloudsmith.io/BrnMk9bbufLlX4Vd/publift/fuseapp/raw/files/FuseAppSDK-iOS-2.8.0.zip",
-            checksum: "7b15bb916941a4d2d6c3276e7ca353a51a9b303b9f2efbcfc97c437839042a6d"
+            url: "https://dl.cloudsmith.io/BrnMk9bbufLlX4Vd/publift/fuseapp/raw/files/FuseAppSDK-iOS-2.9.0.zip",
+            checksum: "4285c83bc1b322f859f028c1ac02c7dc0aa8b3a84c9c71090872fadf422e1168"
         ),
         .binaryTarget(
             name: "PrebidMobile",
@@ -80,8 +80,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "PubliftShared",
-            url: "https://dl.cloudsmith.io/BrnMk9bbufLlX4Vd/publift/fuseapp/raw/files/PubliftShared-iOS-2.8.0.zip",
-            checksum: "15e0c3955786844f8d7ba5f3badd3a56f48c735a975caf92499e8d6a985a68f2"
+            url: "https://dl.cloudsmith.io/BrnMk9bbufLlX4Vd/publift/fuseapp/raw/files/PubliftShared-iOS-2.9.0.zip",
+            checksum: "310b148635501df23c4cf883ef0fee5f78437ed5506742e4550de2e4191a473e"
         )
     ]
 )
